@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конструктор персонажей D&D 5e</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Конструктор персонажей</h1>
+    <p class="subtitle">D&amp;D 5e · пошаговый визард</p>
+  </header>
+
+  <main class="wizard">
+    <!-- Прогресс-бар визарда -->
+    <nav class="progress" id="progress" aria-label="Шаги создания персонажа">
+      <!-- шаги будут рендериться из JS -->
+    </nav>
+
+    <!-- Содержимое текущего шага -->
+    <section class="step-content" id="step-content">
+      <!-- сюда app.js будет рендерить текущий шаг -->
+    </section>
+
+    <!-- Навигация вперёд/назад -->
+    <div class="wizard-nav">
+      <button type="button" id="btn-prev" class="btn btn-secondary">Назад</button>
+      <button type="button" id="btn-next" class="btn btn-primary">Далее</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
